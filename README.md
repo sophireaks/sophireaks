@@ -5,8 +5,8 @@
 **Penetration Tester & Security Engineer**  
 Offensive Security Â· Application Security Â· Vulnerability Research Â· Security Automation
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sophireak-soeng-10b668265/)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Steav.Cyb3r-212C42?style=flat-square&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Steav.Cyb3r)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-18181B?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sophireak-soeng-10b668265/)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-Steav.Cyb3r-27272A?style=flat-square&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Steav.Cyb3r)
 
 </div>
 
@@ -22,7 +22,7 @@ I specialize in **offensive security assessments** and **security engineering**â
 
 | Project | Focus Area | Architecture & Capabilities | Stack |
 | :--- | :--- | :--- | :--- |
-| **[`vscan`](https://github.com/sophireaks/vscan)** | Web App Pentesting & Tooling | Modular CLI vulnerability scanner executing 9 automated reconnaissance and exploitation-validation modules (SQLi, XSS, CORS, SSL/TLS, security headers, cookie attributes) with normalized **CVSS 3.1** scoring. | `Python` `HTTP/TLS` `CVSS 3.1` |
+| **[`vscan`](https://github.com/sophireaks/vscan)** | Web App Pentesting & Tooling | Modular CLI vulnerability scanner executing 10 automated reconnaissance and exploitation-validation modules (SQLi, XSS, Broken Access Control, Login Bypass, CORS, SSL/TLS, security headers, cookies, file & path exposure) with normalized **CVSS 3.1** scoring. | `Python` `HTTP/TLS` `CVSS 3.1` |
 
 ---
 
@@ -65,7 +65,7 @@ I specialize in **offensive security assessments** and **security engineering**â
 
 ### Current Focus
 
-* **Offensive Tooling (`vscan`):** Enhancing detection accuracy across injection and misconfiguration modules, adding structured JSON/SARIF reporting, and building automated test harnesses against intentionally vulnerable targets.
+* **Offensive Tooling (`vscan`):** Enhancing detection accuracy across injection and access-control modules, adding structured JSON/SARIF reporting, and building automated test harnesses against intentionally vulnerable targets.
 * **Practical Labs & Research:** Documenting end-to-end penetration testing methodologies and remediation workflows on TryHackMe (`Steav.Cyb3r`).
 
 ---
